@@ -7,6 +7,12 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- `Setup.cmd` (`tools/setup.ps1`): from a download to a build in one
+  double-click. It checks the tools and asks before installing any, copies the
+  game from Steam into `game\`, removes the SteamStub DRM, catalogs, lifts and
+  builds, and leaves `TIE Fighter (recomp)`. A rerun skips finished steps.
+- `launcher/launcher.json` and an installer workflow for recomp-launcher, run
+  on pushes to master and on `v*` tags.
 - TIE Fighter's Windows 95 executable (the Steam edition, SteamStub removed
   with Steamless) lifted on X-Wing's host and remaster: it boots and plays the
   intro.
@@ -15,6 +21,8 @@ All notable changes to this project are documented here. The format follows
 - High-resolution 3D: TIE's Direct3D mode, drawn at the window's resolution.
 
 ### Changed
+- The SteamStub DRM is removed with pcrecomp's `tools/drm/steamstub.py`
+  instead of Steamless, so nothing outside the toolkit is needed.
 - `--keys` scripts take 512 steps, and shots queue so a burst keeps every
   frame; the README has a hero GIF.
 - The CD music is played by the host (`music.c`, from xvt-recomp), decoding

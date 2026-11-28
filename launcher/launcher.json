@@ -1,0 +1,18 @@
+{
+  "title": "TIE Fighter",
+  "repo": "sp00nznet/tiefighter-recomp",
+  "accent": "#8a93a6",
+  "note": {
+    "windows": "Point it at your Steam copy (the folder holding TIE95.EXE). The first build takes 15 to 30 minutes and about 2 GB. Python and the Visual Studio Build Tools are installed if they are missing; the Build Tools are about 3 GB and add 15 to 30 minutes, and Windows asks for permission once."
+  },
+  "game": {
+    "name": "Star Wars: TIE Fighter (Steam)",
+    "files": ["remastered/TIE95.EXE|TIE95.EXE"],
+    "steam": "STAR WARS Tie Fighter"
+  },
+  "sources": [{ "repo": "sp00nznet/pcrecomp", "ref": "main", "dir": "pcrecomp" }],
+  "setup": {
+    "windows": ["cmd", "/c", "Setup.cmd", "-Yes", "-GameDir", "{game}"]
+  },
+  "play": "* (recomp).cmd"
+}

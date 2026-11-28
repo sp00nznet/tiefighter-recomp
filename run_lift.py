@@ -2,7 +2,7 @@
 """TIE Fighter lift driver: tie95.exe -> src/recomp/gen/.
 
 tie95.exe is TIE Fighter for Windows 95 (MSVC, DirectDraw, base 0x00400000), the
-Steam build after Steamless removed its SteamStub wrapper, catalogued by
+Steam build after pcrecomp's tools/drm/steamstub.py removed its SteamStub wrapper, catalogued by
 disasm32 into work/functions.json. The driver is X-Wing's (xwing-recomp).
 
     py -3 run_lift.py --all
@@ -36,7 +36,7 @@ STATS = os.path.join(_HERE, 'work', 'lift_stats.json')
 # addresses: it would crash in the game, so it is refused (README).
 MODULES = [
     (os.path.join(_HERE, 'work', 'tie95.exe'), os.path.join(_HERE, 'work', 'functions.json'),
-     0x3565fde7, 'TIE95.EXE from Steam, unwrapped by Steamless'),
+     0x3565fde7, 'TIE95.EXE from Steam, unwrapped by pcrecomp tools/drm/steamstub.py'),
 ]
 
 # Entries the catalog does not find (seed_from_log.py from runs).
