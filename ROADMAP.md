@@ -6,3 +6,7 @@
       drawn by gpu.c at the window's resolution
 - [ ] A whole mission flown; the campaign (Tour of Duty)
 - [ ] Everything on X-Wing's remaster roadmap (widescreen, OPT conversion)
+
+## Out of scope
+- Shipping TIE Fighter's files, or anything generated from them (lifted C,
+  disassembly, catalogs, symbol maps): you build from your own copy.
